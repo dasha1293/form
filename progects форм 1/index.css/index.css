@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+body {
+    display: flex;
+    font-family: Arial;
+    justify-content: center;
+    height: 100vh;
+    background-color: grey;
+    align-items: center;
+    /* Добавлено для центрирования по вертикали */
+}
+
+input {
+    display: block;
+    width: 100%;
+    /* Обеспечиваем, чтобы input растягивался на всю ширину родителя */
+    border: 1px solid #b5b5b5;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px;
+}
+
+label {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.form {
+    background-color: white;
+    padding: 75px;
+    flex: 0 1 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-title {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-item {
+    margin-bottom: 16px;
+
+}
+
+.form-btn {
+    background-color: #396d3b;
+    color: white;
+    padding: 15px 30px;
+    align-self: center;
+    transition: background-color 0.3 #396d3b;
+}
+
+.form-btn:hover {
+    background-color: #6fc466;
+}
